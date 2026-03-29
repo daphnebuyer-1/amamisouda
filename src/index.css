@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;700&family=Inter:wght@300;400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif JP", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-silver: #E5E4E2;
+  --color-platinum: #D1D1D1;
+  --color-plum-pink: #D69BA5;
+  --color-deep-gray: #1A1A1A;
+}
+
+body {
+  @apply bg-white text-black font-serif antialiased;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.vertical-text {
+  writing-mode: vertical-rl;
+}
